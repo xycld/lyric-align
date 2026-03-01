@@ -1,0 +1,15 @@
+# Hidden directories — whitelist exceptions
+.*
+!.gitignore
+
+# Rust build output
+/target
+Cargo.lock
+
+# ONNX model files (downloaded separately)
+assets/*.onnx
+assets/*.onnx.data
+
+# OS
+.DS_Store
+Thumbs.db

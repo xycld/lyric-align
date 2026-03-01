@@ -1,0 +1,24 @@
+[package]
+name = "lyric-align"
+version = "0.1.0"
+edition = "2024"
+description = "CTC forced alignment for Chinese and English lyrics — pure Rust, ONNX-based"
+license = "Apache-2.0"
+repository = "https://github.com/xycld/lyric-align"
+keywords = ["lyrics", "alignment", "ctc", "karaoke", "onnx"]
+categories = ["multimedia::audio"]
+
+[dependencies]
+ort = { version = "2.0.0-rc.11", features = ["ndarray"] }
+ndarray = "0.17"
+symphonia = { version = "0.5", features = ["flac", "pcm", "wav"] }
+rubato = "0.15"
+pinyin = "0.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+unicode-general-category = "1"
+
+[[example]]
+name = "align_lrc"
+path = "examples/align_lrc.rs"
